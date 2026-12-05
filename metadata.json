@@ -1,0 +1,8 @@
+{
+  "name": "The buildings you want to go to",
+  "description": "Interactive 3D architectural reconstructions, construction timelines, and archival monograph plates for historical buildings worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
